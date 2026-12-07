@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+# Studio 7 dec 2026: de uitlink naar bol niet laten volgen door crawlers (klikpiek 5 en 6 dec)
+Disallow: /api/uit
 
 Sitemap: https://www.heldenshop.nl/sitemap.xml
 Sitemap: https://www.heldenshop.nl/nieuws/feed.xml
