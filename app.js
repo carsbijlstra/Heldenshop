@@ -63,11 +63,12 @@
       Array.prototype.forEach.call(nodes, function (n) { n.classList.add('in'); });
       return;
     }
+    // threshold 0: een heel lang blok (de lijst met gidsen op een telefoon) haalt 5% nooit en bleef dan onzichtbaar.
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
     Array.prototype.forEach.call(nodes, function (n) { io.observe(n); });
   }
 
